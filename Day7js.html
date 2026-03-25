@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .Div1{
+           border-style: outset;
+           border-radius: 10px;
+           
+        }
+    </style>
+</head>
+<body>
+    <h1>MINI CALCULATOR</h1>
+    <div class="Div1">
+    <label for="">Enter F No.</label>
+    <input type="number" id="FNo.">
+    <br><br>
+        <label for="">Enter S No.</label>
+        <input type="number" id="SNo.">
+        <br><br>
+            <label for="">Result</label>
+         <!-- <input type="number" id="Res" readonly> -->
+           <label id="Res">0</label>
+         <br></br>
+    <button onclick="add()">+</button>
+        <button onclick="sub()">-</button>
+            <button onclick="multiply()">*</button>
+            </div>
+           
+    <script>
+    
+        function add(){  //non parameterised function () brace me kunch na ho tab 
+                  let a  = document.getElementById("FNo.").value;
+        let b = document.getElementById("SNo.").value;
+        let c = parseInt(a) + parseInt(b)
+        // document.getElementById("Res").value=c; //used for ans in input field
+        document.getElementById("Res").innerHTML = c;  //used in label for result
+            // alert("addition: " + c);
+        }
+            function sub(){
+                        let a  = document.getElementById("FNo.").value;
+        let b = document.getElementById("SNo.").value;
+        let c = a-b
+         document.getElementById("Res").value=c;
+            // alert("substraction" + c)
+        }
+            function multiply(){
+                             let a  = document.getElementById("FNo.").value;
+        let b = document.getElementById("SNo.").value;
+        let c = a*b
+         document.getElementById("Res").value=c;
+            // alert("multiplication" + c)
+        }
+    </script>
+</body>
+</html>

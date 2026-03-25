@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>javascript</h1>
+
+
+    <button   onclick="fan()">fan</button>
+    <button   onclick="light()">light</button>
+    <button   onclick="AC()">AC</button>
+    
+    <input type="text"  onchange="AC()">
+    
+    <input type="text"  oninput="tv()">
+    <script>
+        
+    function fan(){
+        alert("fan on")
+        // light()
+        // AC()
+    }  
+    
+     function light(){
+       alert("light on")
+    }  
+    function AC(){
+       alert("AC on")
+    } 
+     function tv(){
+      console.log("tv on")
+    } 
+    </script>
+</body>
+</html>

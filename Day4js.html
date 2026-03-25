@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Nested JS</h1>
+    <script>
+        var age = 18
+        if(age>=18 && age<=20){
+            console.log("you can drive 2 w.")
+            if(age>=18 && age<=60){
+                console.log("you can drive 4 w.")
+            }
+        }
+        var password = 2345;
+        
+        if(password = 2345) {
+            console.log("correct password")
+        }
+        var day = "friday"
+        if(day=="sunday"){
+            alert("today is "+day)
+        }
+        else if(day=="monday"){
+            alert("today is "+day)
+        }
+       else if(day=="tuesday"){
+            alert("today is "+day)
+        }
+       else if(day=="thursday"){
+            alert("today is"+day)
+        }
+       else if(day=="friday"){
+            alert("today is "+day)
+        }
+        else{
+            alert("today is saturday")
+        }
+        var lang = 0 ; 
+        switch(lang){
+            case 1:
+                alert( "Marathi")
+                break;
+
+            case 2:
+                 alert( "Hindi")
+                break;
+
+            case 3:
+                 alert( "English")
+                break;
+
+                default:
+                    alert("Invalid Input")
+                    break;
+        }
+        let ag  = (age < 18) ? "minor" : "adult";
+       
+        </script>
+</body>
+</html>
